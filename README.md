@@ -1,39 +1,23 @@
-1.- En la pelicular resulta importante nunca perder de foco, que Rita, fue evaluada desde la ignorancia de su contexto, por lo que visto desde una mirada ajena a su experiencia de vida, su cultura y su mundo, se inserta con otra cosmovisión en donde la propia Rita, se encuentra fuera de la construcción social, colocando la en un estatus de locura o 'anormalidad, dándole un diagnostico erróneo de esquizofrenia, como resultado de una evaluación desde un contexto diferente, en donde la sociedad estado unidnse desde una perspectiva de un modelo medico hegemónico, que no contempla la diversidad cultural, borra la historia del sujeto, invalidando la identidad de Rita y condenándola a viví durante años en un centro Psiquiátrico.
 
-2.- Como pudimos ver en este documental bibliográfico, si bien, Rita estaba en una situación de vulnerabilidad por los eventos que acababa de vivir, como la perdida simbólica de un hijo, el robo de sus patrimonio, lo que no la colocaba en una situación de estabilidad psico emocional, el conocer su historia y su cultura era vital, para poder entender que ella no hablaba ingles ni español, tenia su propio idioma, así como su necesidad de bailar no eran delirios o síntomas psiquiátricos, era una característica propia de Rita, ya que ella disfrutaba de bailar, por lo que al ser reconocida como un ser único y atender sus necesidades especificas, esto podría haber contribuido a que Rita no fuera secuestrada y se le hubiera atendido de forma digna.
+Fase 1: Montaje, Equipo y Plantas (Día 1)
 
-3.- Se observa una relación de asimetría, subordinación y verticalizada total por parte de las instituciones, al no considerar su universo socio cultural, invalidándolo, y utilizando esto, como un recursos para diagnosticar erróneamente a Rita, desde una total ignorancia así como una soberbia, que no permitía cuestionar le hegemonía de los saberes que estaban inscritos en los médicos, ya que no consideraron que tal vez Rita no tenia delirios y balbuceaba, en su lugar considerar que hablaba otro idioma
-y por parte de Rita, aun que sedada y medicada se observa una resistencia, una necesidad de mantener su autonomía,  ya que a pesar de la brusca forma en la que fue agredida de múltiples formas, desde su trinchera, nunca olvido su idioma, nunca olvido que a ella le gustaba bailar y cantar, y nunca perdió su individualidad al buscar prendas que la hicieran sentir ella.
+• Calentador sumergible con termostato: 1 pieza de 75W o 100W (ajustar a 26 °C).
+• Reflector LED de exteriores (6500K luz fría): 1 pieza de 20W-30W (o 2 de 10W si la pecera es muy larga).
+• Arena de sílice o grava muy fina (1-2 mm): 7 a 8 kg.
+• Material biológico (canutillos de cerámica o Matrix): ½ litro (250-500 g) para meter dentro de tu filtro.
+• Esponja negra porosa (para prefiltro): 1 bloque (para cubrir la rejilla de succión).
+• Anticloro / Acondicionador (Pentabiocare o Seachem Prime): 1 frasco (100-250 ml).
+• Tronco natural (Raíz de Mangle o Vid): 1 pieza mediana.
+• Vallisneria (Nana o Gigante): 2 a 3 macetas (para el fondo).
+• Ambulia (Limnophila sessiliflora): 2 macetas (para esquinas traseras).
+• Anubia Nana: 2 plantas (amarradas al tronco/piedras, sin enterrar).
+• Helecho de Java: 1 a 2 matas (amarradas al tronco/piedras, sin enterrar).
+• Pastillas fertilizantes de raíz (Opcional): 1 paquete (10 tabletas).
 
-4 ¿Cómo afectan los prejuicios y la discriminación a la manera en que Rita es tratada?
+Fase 2: Peces y Alimento (Después de 3-4 semanas de ciclado)
 
-Al tener un desconocimiento tal de el contexto, modo y estilo de vida de Rita, los doctores realizaron una evaluación sesgada y sin fundamentos, al considerar las costumbres y el idioma de Rita como desvarías de una persona con problemas mentales, dejando en evidencia los prejuicios raciales, culturales y de genero, propios de la medicina hegemónica, que considera a todo lo diferente como inferior. Esto provoco que Rita, fuera encerrada por muchos años. consecuencia de esto, Rita fue victima de la iatrogenia, al tener consecuencias provocadas por el tratamiento medico como el parkinsonismo.
-
-5 ¿Qué nos enseña la historia de Rita sobre la importancia de escuchar y comprender las experiencias de cada persona?
-
-Pienso que de manera personal, lo que mas impacto tubo en la forma en la que yo percibo mis relaciones personales es que cada individuo a través de su propia construcción, vive y percibe sus necesidades de vida, realización, de salud, especifica, por lo que no solo es necesario buscar un estado de salud, en conocer a la persona desde su individualidad, para entender cuales son sus verdaderas necesidades y crear una relación de atención y acompañamiento real desde la horizontalidad y la validación de las experiencia de cada individuo, como lo que es, un ser único con necesidades, especificas, que se circunscribe de acuerdo a sus características histórico culturales y como el mismo las interpreta.
-
-6 ¿Qué diferencias existen entre tratar a una persona como un objeto de estudio y reconocerla como  una persona con voz y derechos?
-
-Los Modelo s de atención Hegemónica, al ser procesos institucionales circunscritos por la burocracia y el capitalismo, no buscan una atención para los individuos, se realiza un proceso de medicalización capitalista por el cual, la finalidad de la atención no es brindar salud a las personas, es obtener el máximo beneficio por el mínimo costo. Esto se logra, creando modelos que despersonalicen a los individuos alejándolos de su proceso socio histórico cultural, dando les una etiqueta de objeto de estudio, esto permite dar una atención sistemática, rápida y con una mirada consumista al solo proporcionar soluciones que inciden en los factores de riesgo proximales y no consideran las condiciones de vida.
-Para que las personas logren tener una asistencia holística, es importante reconocerlos como individuos únicos, que tienen la capacidad de tener saberes y valores, considerándolos dentro del proceso de salud enfermedad, así como reconocerlos capaces de actuar ante el duro camino de mantener la salud o alcanzar su propia salud individual.
-
-7 ¿Cómo influyen las condiciones sociales y culturales en las que posibilidades de Rita de recibir una atención adecuada?
-
-Se sobre ponen de manera directa en la atención que recibe Rita, ya por un lado las condiciones sociales y culturales de los médicos, los sesga y al no tener una noción mas amplia, de acuerdo a las propis condiciones sociales y culturales, les dicta que la manera correcta de actuar es realizar el proceso de acuerdo a como lo realizaron, visto como una característica etnocéntrica de los modelos médicos hegemónicos.
-En contra posición, las condiciones sociales y culturales de Rita en un entorno ajeno, en donde la barrera del leguaje confundido con síntomas psiquiátricos, le impidieron defenderse y tener la posibilidad de obtener una atención digna mas encaminada a un acompañamiento por la tristeza que sufría después de vivir tantos infortunios. Esto tubo en consecuencia daños en las capacidades 
-
-8 ¿Quién decide que comportamientos son normales o anormales? ¿Qué consecuencias puede tener esa clasificación?
-
-Me parece complicado, pero, pienso que lo normal o anormal, es un ente vivo imaginario, este pierde o gana valor, dependiendo de el numero de personas que crean en ese ente en un periodo físico y de tiempo determinado, por lo que las consecuencias pueden no tener limite, ya que habrá comportamientos que para una comunidad son una cuestión de todo los días, siendo que para otra comunidad el mismo comportamiento puede ser la accion mas atroz, como el consumo de ciertas carnes haciendo la comparativa entre oriente y occidente.
-Pienso que es importante, no solo desde mi perspectiva como promotor de la salud, si no como ser humano, considerar la multiplicidad de realidades y no condenar como correctas o incorrectas, solo son hechos interpretados que tienen que ser evaluados de acuerdo al tiempo y el espacio en donde me encuentro. Claro esta, con sus reservas relacionadas a una ética y una moral que se enfoque en el bien común y promover un estado de bienestar para mi y para los demás, sin sobre poner mis necesidades.
-
-9.- ¿Qué deberían de cambiar las instituciones de salud para brindar una atención respetuosa de la diversidad cultural?
-
-Pienso que es un tema muy complicado ya que se ve atravesado por múltiples factores, pero de acuerdo a los textos revisados y al ejemplo observado en el video documental.
-es imperativo, comenzar a realizar las atenciones desde una perspectiva integrador, en donde se consideren las experiencias vividas de los individuos, su contexto histórico socio cultural, permitirle a los enfermos formar parte de su proceso salud enfermedad de forma activa, dando le valor a sus saberes y conocimientos, todo lo anterior permitirá una atención horizontal en donde la final no es arreglar individuos dañados, es acompañar a seres humanos a alcanzar su potencialidad de salud, única e irrepetible.
-
-10.- ¿que diferencia existe entre la atención medica institucional, la atención medica tradicional, los cuidados familiares y comunitarios y las practicas de autoatención? 
-incluya ejemplos
-
-11.- ¿Qué nos enseña la historia de Rita sobre la importancia de escuchar, comprender y respetar a las personas en los proceso de salud enfermedad?
+• Tetra Fantasma Negro: 6 a 8 ejemplares (meter primero).
+• Corydora Panda: 4 a 5 ejemplares (meter primero junto con los Tetras).
+• Cíclido Ramirezi: 2 ejemplares — 1 macho y 1 hembra (meter 2 semanas después de los Tetras/Corydoras).
+• Alimento en hojuelas o gránulos pequeños: 1 bote chico (para Tetras y Ramirezi).
+• Alimento en pastillas hundibles de fondo: 1 bote o sobre chico (para las Corydoras Panda).
